@@ -42,6 +42,6 @@ If you are unable to login signup the up by clicking on the registration button.
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/sign%20up.png)
 
-After registration come to  login page and use your mail and password to login the application. For valid id and password you get logged in and you are directed the welcome page as shown below.
+After registration come to  login page and use your mail and password to login the application. For valid id and password you get logged in and you are directed the welcome page as shown below. If you want to logout of the application just click on the logout button, then you will be logged out of the application. This will again redirect to the login page.
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/loged%20in.png)
