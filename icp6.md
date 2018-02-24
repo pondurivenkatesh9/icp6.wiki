@@ -34,6 +34,7 @@ Then we get the app running in browser then we make necessary changes to code us
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/after%20execution.png)
 
+If we have already registered with the app then we will be able to login using the username and password as shown below. If we don't have account in this app it displays like not an user and please register.
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/login.png)
 
