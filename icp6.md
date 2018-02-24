@@ -38,6 +38,10 @@ If we have already registered with the app then we will be able to login using t
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/login.png)
 
+If you are unable to login signup the up by clicking on the registration button. This will update to a page where it will ask some valid credentials like userid, email, first name, last name and password. After providing required credentials click on signup button. now you are a registered user for app and you can login using your mail and password. 
+
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/sign%20up.png)
+
+After registration come to  login page and use your mail and password to login the application. For valid id and password you get logged in and you are directed the welcome page as shown below.
 
 ![](https://github.com/pondurivenkatesh9/icp6/blob/master/documentation/loged%20in.png)
